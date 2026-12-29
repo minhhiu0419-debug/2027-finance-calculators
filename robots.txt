@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minhhiu0419-debug.github.io/2027-finance-calculators/sitemap.xml
