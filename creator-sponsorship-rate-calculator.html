@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 YouTube, TikTok &amp; UGC Sponsorship Rate Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 influencer & UGC sponsorship pricing calculator. Estimate fair brand deal rates for YouTube integrations, TikTok videos, Instagram Reels, and usage rights.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/creator-sponsorship-rate-calculator.html">
+<style>
+  :root { --purple:#4C1D95; --dark:#160D2B; --cyan:#38BDF8; --gold:#FACC15; --bg:#F7F6FC; --card:#FFFFFF; --text:#1F2933; --muted:#5B5D70; --border:#E2DFF0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#110A22; padding:12px 20px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:13.5px; }
+  nav a { color:#D8D2F0; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(56,189,248,.18); color:var(--cyan); }
+  header { background:linear-gradient(135deg,#160D2B 0%,#3B1775 55%,#1E3A8A 100%); color:#fff; padding:44px 20px 58px; text-align:center; }
+  .badge { display:inline-block; background:rgba(56,189,248,.18); color:var(--cyan); border:1px solid rgba(56,189,248,.45); font-size:12px; font-weight:800; letter-spacing:1.1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,40px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#DDD6FE; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(45,20,90,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input, .field select { width:100%; padding:11px 13px; border:1px solid #D1CCE6; border-radius:9px; font-size:15px; font-weight:700; background:#fff; }
+  .res { background:#F5F3FF; border:1px solid #DDD6FE; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:11px 0; border-bottom:1px solid #E5E0FA; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--purple); }
+  .hero-rate { background:var(--dark); color:#fff; border-radius:12px; padding:18px; text-align:center; margin:14px 0; }
+  .hero-rate span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--cyan); font-weight:700; }
+  .hero-rate strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--purple); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#EDE9FE; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#160D2B; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--purple); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball Calc</a>
+  <a href="./wedding-budget-calculator.html">Wedding Budget Calc</a>
+  <a href="./creator-sponsorship-rate-calculator.html" class="active">Creator Rate Calc</a>
+  <a href="./vn-shopee-tiktok.html">Shopee/TikTok VN</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Creator Pricing Tool &bull; Zero Signup</div>
+  <h1>YouTube, TikTok &amp; UGC Sponsorship Rate Calculator</h1>
+  <p>Stop undercharging brands in 2027. Calculate your fair base rate, 90-day paid ad usage rights, and exclusivity quote in seconds.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Platform &amp; Format</label>
+        <select id="plat" onchange="calc()">
+          <option value="28">YouTube 60s Dedicated Integration ($28 base CPM)</option>
+          <option value="18">TikTok / Reels Dedicated Video ($18 base CPM)</option>
+          <option value="45">YouTube Full Dedicated Review ($45 base CPM)</option>
+          <option value="14">YouTube Shorts / Story Bundle ($14 base CPM)</option>
+        </select>
+      </div>
+      <div class="field"><label>Average Views (Last 10 Posts)</label><input id="views" type="number" value="25000" step="1000" oninput="calc()"></div>
+      <div class="field"><label>Niche Multiplier</label>
+        <select id="niche" onchange="calc()">
+          <option value="1.45">Finance / Tech / SaaS / B2B (1.45x)</option>
+          <option value="1.15" selected>Productivity / Business / Education (1.15x)</option>
+          <option value="1.0">Lifestyle / Beauty / Fitness (1.0x)</option>
+          <option value="0.85">Gaming / Memes / Entertainment (0.85x)</option>
+        </select>
+      </div>
+      <div class="field"><label>Paid Ad Usage Rights (90 Days Whitelisting)</label>
+        <select id="usage" onchange="calc()">
+          <option value="0">Organic Post Only (+0%)</option>
+          <option value="0.35" selected>Include 90-Day Paid Usage Rights (+35%)</option>
+          <option value="0.60">Include 6-Month Paid Usage + Exclusivity (+60%)</option>
+        </select>
+      </div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Base Integration Quote</span><strong id="r_base">$805</strong></div>
+        <div class="kpi"><span>Usage / Exclusivity Add-On</span><strong id="r_add">$282</strong></div>
+        <div class="kpi"><span>Recommended Negotiation Range</span><strong id="r_range">$975 – $1,250</strong></div>
+        <div class="hero-rate">
+          <span>Target Quote to Send Brand</span>
+          <strong id="r_total">$1,087</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Manage your entire 2027 Content Calendar, Brand Deal CRM, Unpaid Sponsor Invoices &amp; AdSense/Affiliate Income in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a href="https://minhhiu.gumroad.com/l/2027-content-creator-os" target="_blank">Get 2027 Content Creator OS ($15) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">Get All 6 Templates ($39 Vault)</a></footer>
+<script>
+function calc(){
+  const cpm = +plat.value||20, v = +views.value||0, mult = +niche.value||1, u = +usage.value||0;
+  const base = Math.max(150, (v/1000) * cpm * mult);
+  const add = base * u;
+  const total = base + add;
+  r_base.textContent = '$' + Math.round(base).toLocaleString('en-US');
+  r_add.textContent = '$' + Math.round(add).toLocaleString('en-US');
+  r_total.textContent = '$' + Math.round(total).toLocaleString('en-US');
+  r_range.textContent = '$' + Math.round(total*0.9).toLocaleString('en-US') + ' – $' + Math.round(total*1.15).toLocaleString('en-US');
+}
+calc();
+</script>
+</body>
+</html>

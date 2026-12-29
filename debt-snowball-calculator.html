@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Debt Snowball Payoff Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free interactive 2027 Debt Snowball calculator. Enter up to 5 balances and your extra monthly payment to see your exact debt-free date and total months saved.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/debt-snowball-calculator.html">
+<style>
+  :root { --dark:#131836; --accent:#2D6A4F; --gold:#F6C945; --bg:#F5F7FA; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D8E0EB; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#0F172A; padding:12px 20px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:13.5px; }
+  nav a { color:#CBD5E1; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(246,201,69,.18); color:var(--gold); }
+  header { background:linear-gradient(135deg,#0F172A 0%,#1E293B 55%,#1B4332 100%); color:#fff; padding:44px 20px 58px; text-align:center; }
+  .badge { display:inline-block; background:rgba(246,201,69,.18); color:var(--gold); border:1px solid rgba(246,201,69,.4); font-size:12px; font-weight:800; letter-spacing:1.1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,40px); font-weight:900; max-width:760px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#D5E6DF; max-width:640px; margin:0 auto; }
+  main { max-width:1040px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(15,23,42,.08); padding:26px; display:grid; grid-template-columns:1.25fr 1fr; gap:26px; }
+  @media(max-width:820px){ .box { grid-template-columns:1fr; } }
+  table { width:100%; border-collapse:collapse; margin-bottom:16px; }
+  th { text-align:left; font-size:12px; text-transform:uppercase; color:var(--muted); padding:8px 6px; border-bottom:2px solid var(--border); }
+  td { padding:7px 5px; border-bottom:1px solid #EEF2F7; }
+  td input { width:100%; padding:8px 9px; border:1px solid #CBD5E0; border-radius:8px; font-size:14px; font-weight:600; }
+  .extra-box { background:#F0FDF4; border:1px solid #BBF7D0; border-radius:12px; padding:16px; margin-top:10px; }
+  .extra-box label { display:block; font-weight:800; font-size:14px; color:#14532D; margin-bottom:6px; }
+  .extra-box input { width:100%; padding:11px 13px; border:1px solid #86EFAC; border-radius:9px; font-size:16px; font-weight:800; }
+  .res { background:#F8FAFC; border:1px solid #CBD5E1; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:11px 0; border-bottom:1px solid #E2E8F0; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:#1B4332; }
+  .highlight { background:#1B4332; color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .highlight span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#A7F3D0; font-weight:700; }
+  .highlight strong { font-size:28px; color:var(--gold); font-weight:900; }
+  .upsell { background:#0F172A; color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#CBD5E1; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#0F172A; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:#1B4332; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./debt-snowball-calculator.html" class="active">Debt Snowball Calc</a>
+  <a href="./wedding-budget-calculator.html">Wedding Budget Calc</a>
+  <a href="./creator-sponsorship-rate-calculator.html">Creator Rate Calc</a>
+  <a href="./vn-shopee-tiktok.html">Shopee/TikTok VN</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Debt Payoff Tool &bull; Zero Signup</div>
+  <h1>2027 Debt Snowball Payoff Calculator</h1>
+  <p>Enter your credit cards, auto loans, or student loans plus your extra monthly snowball to see how many months and dollars of interest you save.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <table>
+        <thead><tr><th>Debt Name</th><th>Balance ($)</th><th>APR (%)</th><th>Min/Mo ($)</th></tr></thead>
+        <tbody id="rows">
+          <tr><td><input value="Store Card"></td><td><input type="number" class="bal" value="1800" oninput="calc()"></td><td><input type="number" class="apr" value="22.9" step="0.1" oninput="calc()"></td><td><input type="number" class="min" value="65" oninput="calc()"></td></tr>
+          <tr><td><input value="Travel Visa"></td><td><input type="number" class="bal" value="4900" oninput="calc()"></td><td><input type="number" class="apr" value="19.9" step="0.1" oninput="calc()"></td><td><input type="number" class="min" value="145" oninput="calc()"></td></tr>
+          <tr><td><input value="Auto Loan"></td><td><input type="number" class="bal" value="11200" oninput="calc()"></td><td><input type="number" class="apr" value="6.8" step="0.1" oninput="calc()"></td><td><input type="number" class="min" value="285" oninput="calc()"></td></tr>
+          <tr><td><input value="Student Loan"></td><td><input type="number" class="bal" value="5600" oninput="calc()"></td><td><input type="number" class="apr" value="5.2" step="0.1" oninput="calc()"></td><td><input type="number" class="min" value="110" oninput="calc()"></td></tr>
+        </tbody>
+      </table>
+      <div class="extra-box">
+        <label>Extra Monthly Snowball Payment ($ / month)</label>
+        <input id="extra" type="number" value="350" step="25" oninput="calc()">
+      </div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Total Starting Debt</span><strong id="r_tot">$23,500</strong></div>
+        <div class="kpi"><span>Min-Only Payoff Time</span><strong id="r_m_min">48 months</strong></div>
+        <div class="kpi"><span>Snowball Payoff Time</span><strong id="r_m_snow">28 months</strong></div>
+        <div class="kpi"><span>Estimated Interest Saved</span><strong id="r_int">$2,480</strong></div>
+        <div class="highlight">
+          <span>Months Shaved Off Your Debt-Free Date</span>
+          <strong id="r_saved">20 Months Faster!</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Track up to 8 debts, 12-Month 50/30/20 Budget, Net Worth Chart &amp; 10 Sinking Funds automatically in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a href="https://minhhiu.gumroad.com/l/2027-personal-finance-dashboard" target="_blank">Get 2027 Debt Snowball Sheet ($14) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">Get All 6 Templates ($39 Vault)</a></footer>
+<script>
+function sim(debts, extra){
+  let list = debts.map(d => ({...d})).filter(d => d.bal > 0);
+  list.sort((a,b) => a.bal - b.bal);
+  let months = 0, totalInt = 0;
+  const totalBudget = list.reduce((s,d)=>s+d.min,0) + extra;
+  while(list.some(d=>d.bal>0.01) && months < 360){
+    months++;
+    let avail = totalBudget;
+    for(const d of list){
+      if(d.bal <= 0.01) continue;
+      const intr = d.bal * (d.apr/100/12);
+      totalInt += intr;
+      d.bal += intr;
+    }
+    for(const d of list){
+      if(d.bal <= 0.01) continue;
+      const pay = Math.min(d.bal, d.min, avail);
+      d.bal -= pay; avail -= pay;
+    }
+    for(const d of list){
+      if(d.bal <= 0.01 || avail <= 0.01) continue;
+      const pay = Math.min(d.bal, avail);
+      d.bal -= pay; avail -= pay;
+    }
+  }
+  return {months, totalInt};
+}
+function calc(){
+  const bals = [...document.querySelectorAll('.bal')].map(e=>+e.value||0);
+  const aprs = [...document.querySelectorAll('.apr')].map(e=>+e.value||0);
+  const mins = [...document.querySelectorAll('.min')].map(e=>+e.value||0);
+  const debts = bals.map((b,i)=>({bal:b, apr:aprs[i], min:mins[i]}));
+  const extra = +document.getElementById('extra').value||0;
+  const tot = debts.reduce((s,d)=>s+d.bal,0);
+  const base = sim(debts, 0);
+  const snow = sim(debts, extra);
+  const savedM = Math.max(0, base.months - snow.months);
+  const savedI = Math.max(0, base.totalInt - snow.totalInt);
+  r_tot.textContent = '$' + Math.round(tot).toLocaleString('en-US');
+  r_m_min.textContent = base.months >= 360 ? '30+ yrs' : base.months + ' months';
+  r_m_snow.textContent = snow.months >= 360 ? '30+ yrs' : snow.months + ' months';
+  r_int.textContent = '$' + Math.round(savedI).toLocaleString('en-US');
+  r_saved.textContent = savedM + ' Months Faster!';
+}
+calc();
+</script>
+</body>
+</html>

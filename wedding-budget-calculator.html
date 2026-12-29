@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Wedding Budget Breakdown Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 Wedding Budget & Per-Guest Cost Calculator. Enter your total wedding budget and guest count for instant category allocations across venue, catering, photo, attire & flowers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/wedding-budget-calculator.html">
+<style>
+  :root { --rose:#6D2E46; --dark:#2A1520; --gold:#F3C969; --bg:#FDF9FA; --card:#FFFFFF; --text:#231F20; --muted:#61565B; --border:#EADAE0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#23111A; padding:12px 20px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:13.5px; }
+  nav a { color:#E8D5DC; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(243,201,105,.2); color:var(--gold); }
+  header { background:linear-gradient(135deg,#2A1520 0%,#5B2339 55%,#7D3551 100%); color:#fff; padding:44px 20px 58px; text-align:center; }
+  .badge { display:inline-block; background:rgba(243,201,105,.18); color:var(--gold); border:1px solid rgba(243,201,105,.45); font-size:12px; font-weight:800; letter-spacing:1.1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,40px); font-weight:900; max-width:760px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#F5DCE5; max-width:640px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(80,25,45,.08); padding:28px; display:grid; grid-template-columns:1fr 1.2fr; gap:28px; }
+  @media(max-width:780px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:16px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:6px; }
+  .field input { width:100%; padding:12px 14px; border:1px solid #DEC8D1; border-radius:10px; font-size:16px; font-weight:700; }
+  .summary { background:#FAF2F5; border:1px solid #E7CDD7; border-radius:13px; padding:18px; margin-top:16px; }
+  .summary div { display:flex; justify-content:space-between; padding:8px 0; font-size:15px; border-bottom:1px solid #EEDAE2; }
+  .summary div:last-child { border-bottom:none; }
+  .summary strong { color:var(--rose); font-size:18px; }
+  .cat-row { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid #F3E8EC; font-size:14.5px; }
+  .cat-row span { color:var(--muted); font-weight:600; }
+  .cat-row strong { color:var(--dark); font-size:16px; }
+  .upsell { margin-top:20px; background:var(--dark); color:#fff; border-radius:13px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#EBD4DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#23111A; font-weight:900; text-decoration:none; padding:10px 20px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--rose); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball Calc</a>
+  <a href="./wedding-budget-calculator.html" class="active">Wedding Budget Calc</a>
+  <a href="./creator-sponsorship-rate-calculator.html">Creator Rate Calc</a>
+  <a href="./vn-shopee-tiktok.html">Shopee/TikTok VN</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Wedding Planner Tool &bull; Zero Signup</div>
+  <h1>2027 Wedding Budget Breakdown Calculator</h1>
+  <p>Enter your target wedding budget and guest count to get an instant, realistic industry-standard allocation across every vendor category.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Total Target Wedding Budget ($)</label><input id="bud" type="number" value="35000" step="1000" oninput="calc()"></div>
+      <div class="field"><label>Estimated Guest Count</label><input id="guests" type="number" value="120" step="5" oninput="calc()"></div>
+      <div class="field"><label>Emergency / Contingency Buffer (%)</label><input id="buf" type="number" value="8" step="1" oninput="calc()"></div>
+      <div class="summary">
+        <div><span>Cost Per Guest</span><strong id="r_guest">$292 / guest</strong></div>
+        <div><span>Emergency Contingency</span><strong id="r_buf">$2,800</strong></div>
+        <div><span>Spendable Vendor Budget</span><strong id="r_spend">$32,200</strong></div>
+      </div>
+      <div class="upsell">
+        <p>Track Estimated vs. Actual vs. Paid vendor invoices, 300-Guest RSVP &amp; Seating, plus 12-Month Checklist in Excel &amp; Google Sheets — code <strong>NEWYEAR2027</strong> saves 25%!</p>
+        <a href="https://minhhiu.gumroad.com/l/2027-wedding-budget-planner" target="_blank">Get 2027 Wedding Planner ($19) &rarr;</a>
+      </div>
+    </div>
+    <div id="cats"></div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">Get All 6 Templates ($39 Vault)</a></footer>
+<script>
+const ITEMS = [
+  ['Venue & Rentals (25%)', 0.25],
+  ['Catering, Bar & Cake (24%)', 0.24],
+  ['Photography & Videography (13%)', 0.13],
+  ['Flowers & Decor (10%)', 0.10],
+  ['Attire, Hair & Makeup (9%)', 0.09],
+  ['Music / DJ / Entertainment (7%)', 0.07],
+  ['Invitations, Signage & Favors (4%)', 0.04],
+  ['Rings, Officiant & Misc (8%)', 0.08]
+];
+function calc(){
+  const b = +bud.value||0, g = Math.max(1, +guests.value||1), bf = (+buf.value||0)/100;
+  const bufAmt = b * bf, spend = Math.max(0, b - bufAmt);
+  r_guest.textContent = '$' + Math.round(b/g).toLocaleString('en-US') + ' / guest';
+  r_buf.textContent = '$' + Math.round(bufAmt).toLocaleString('en-US');
+  r_spend.textContent = '$' + Math.round(spend).toLocaleString('en-US');
+  cats.innerHTML = ITEMS.map(([name,pct]) =>
+    `<div class="cat-row"><span>${name}</span><strong>$${Math.round(spend*pct).toLocaleString('en-US')}</strong></div>`
+  ).join('');
+}
+calc();
+</script>
+</body>
+</html>
