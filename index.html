@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 E-Commerce Profit, Freelance Tax &amp; Debt Snowball Calculators | Minh Hieu Studio</title>
+<meta name="description" content="Free interactive 2027 calculators for Etsy/Shopify profit margins, freelancer quarterly taxes, and 50/30/20 budgets. Plus automated Excel & Google Sheets dashboards.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free 2027 Profit, Tax & Budget Calculators | Minh Hieu Studio">
+<meta property="og:description" content="Calculate Etsy/Shopify margins, freelancer quarterly taxes, and 50/30/20 debt snowball instantly — free online tool + 2027 Excel & Google Sheets templates.">
+<meta property="og:url" content="https://minhhiu0419-debug.github.io/2027-finance-calculators/">
+<style>
+  :root { --dark:#162447; --sage:#1B4332; --accent:#2D6A4F; --gold:#F6C945; --bg:#F5F7F5; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D6E0DA; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  header { background:linear-gradient(135deg,#0F291E 0%,#1B4332 55%,#162447 100%); color:#fff; padding:56px 20px 64px; text-align:center; }
+  .badge { display:inline-block; background:rgba(246,201,69,.18); color:var(--gold); border:1px solid rgba(246,201,69,.4); font-size:12px; font-weight:800; letter-spacing:1.2px; padding:6px 14px; border-radius:999px; margin-bottom:14px; text-transform:uppercase; }
+  header h1 { font-size:clamp(28px,4vw,44px); font-weight:900; max-width:780px; margin:0 auto 12px; line-height:1.15; }
+  header p { font-size:17px; color:#D8EDE2; max-width:640px; margin:0 auto 24px; }
+  .hero-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:13px 24px; border-radius:10px; font-weight:800; text-decoration:none; font-size:15px; transition:transform .15s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn-gold { background:var(--gold); color:#111D26; }
+  .btn-ghost { background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.28); }
+
+  main { max-width:1100px; margin:-30px auto 60px; padding:0 20px; }
+  .calc-box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(15,35,25,.08); padding:28px; margin-bottom:44px; }
+  .tabs { display:flex; gap:8px; margin-bottom:22px; flex-wrap:wrap; }
+  .tab { border:1px solid var(--border); background:#F1F5F3; color:var(--text); padding:10px 18px; border-radius:10px; font-weight:700; cursor:pointer; font-size:14px; }
+  .tab.active { background:var(--sage); color:#fff; border-color:var(--sage); }
+  .panel { display:none; } .panel.active { display:grid; grid-template-columns:1.1fr 1fr; gap:26px; }
+  @media(max-width:760px){ .panel.active { grid-template-columns:1fr; } }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-size:13px; font-weight:700; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:11px 13px; border:1px solid #CBD5E0; border-radius:9px; font-size:15px; font-weight:600; }
+  .result-card { background:#F5F9F7; border:1px solid #C6DCD0; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #DCE8E1; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--sage); }
+  .upsell { margin-top:16px; background:var(--sage); color:#fff; border-radius:11px; padding:16px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:10px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#111D26; font-weight:800; text-decoration:none; padding:9px 18px; border-radius:8px; font-size:14px; }
+
+  .sec-title { text-align:center; margin:48px 0 26px; }
+  .sec-title h2 { font-size:30px; font-weight:900; color:var(--sage); margin-bottom:6px; }
+  .sec-title p { color:var(--muted); font-size:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:20px; }
+  .pcard { background:#fff; border:1px solid var(--border); border-radius:14px; padding:22px; display:flex; flex-direction:column; box-shadow:0 6px 18px rgba(15,35,25,.05); }
+  .pcard.featured { border:2px solid var(--sage); background:#FAFDFA; }
+  .ptag { display:inline-block; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1px; padding:4px 10px; border-radius:999px; background:#E8F3EE; color:var(--sage); width:fit-content; margin-bottom:10px; }
+  .pcard h3 { font-size:18px; font-weight:800; margin-bottom:8px; color:var(--text); }
+  .pcard p { font-size:14px; color:var(--muted); margin-bottom:18px; flex:1; }
+  .pfoot { display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #EEF2F0; }
+  .price { font-size:22px; font-weight:900; color:var(--sage); }
+  .buy { background:var(--sage); color:#fff; text-decoration:none; font-weight:800; padding:9px 16px; border-radius:8px; font-size:14px; }
+  footer { text-align:center; padding:32px 20px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); }
+</style>
+</head>
+<body>
+<header>
+  <div class="badge">Minh Hieu Studio &bull; 2027 Financial Tools</div>
+  <h1>Free 2027 Profit, Tax &amp; Budget Calculators</h1>
+  <p>Calculate your true Etsy/Shopify margins, freelancer tax reserve, and 50/30/20 budget instantly—or grab our automated Excel &amp; Google Sheets dashboards.</p>
+  <div class="hero-btns">
+    <a class="btn btn-gold" href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">Get All 6 Templates — $39 (Save 60%)</a>
+    <a class="btn btn-ghost" href="https://minhhiu.gumroad.com/l/free-2027-budget-profit-check" target="_blank">Download Free 2027 Starter Sheet ($0)</a>
+  </div>
+</header>
+
+<main>
+  <div class="calc-box">
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('ecom',this)">1. Etsy / Shopify Profit Calc</button>
+      <button class="tab" onclick="showTab('tax',this)">2. Freelancer Quarterly Tax Calc</button>
+      <button class="tab" onclick="showTab('b50',this)">3. 50/30/20 Budget Calc</button>
+    </div>
+
+    <!-- Calculator 1: E-com -->
+    <div id="ecom" class="panel active">
+      <div>
+        <div class="field"><label>Retail Selling Price ($)</label><input id="e_price" type="number" value="34" oninput="calcEcom()"></div>
+        <div class="field"><label>Product Cost / COGS ($)</label><input id="e_cogs" type="number" value="8.5" oninput="calcEcom()"></div>
+        <div class="field"><label>Shipping + Packaging ($)</label><input id="e_ship" type="number" value="4.2" oninput="calcEcom()"></div>
+        <div class="field"><label>Marketplace + Payment Fee (%)</label><input id="e_fee" type="number" value="10.5" oninput="calcEcom()"></div>
+        <div class="field"><label>Ad / Affiliate Spend (%)</label><input id="e_ads" type="number" value="12" oninput="calcEcom()"></div>
+      </div>
+      <div class="result-card">
+        <div>
+          <div class="kpi"><span>Platform &amp; Ad Fees / Unit</span><strong id="r_efees">$7.65</strong></div>
+          <div class="kpi"><span>Break-Even Minimum Price</span><strong id="r_ebe">$16.39</strong></div>
+          <div class="kpi"><span>True Net Profit / Unit</span><strong id="r_eprof">$13.65</strong></div>
+          <div class="kpi"><span>Net Profit Margin</span><strong id="r_emarg">40.1%</strong></div>
+        </div>
+        <div class="upsell">
+          <p>Want to track 500+ orders, multi-channel fees &amp; 12-month P&amp;L automatically?</p>
+          <a href="https://minhhiu.gumroad.com/l/2027-ecommerce-seller-dashboard" target="_blank">Get E-Commerce Dashboard ($16) &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calculator 2: Freelancer Tax -->
+    <div id="tax" class="panel">
+      <div>
+        <div class="field"><label>Monthly Gross Revenue ($)</label><input id="t_rev" type="number" value="8500" oninput="calcTax()"></div>
+        <div class="field"><label>Monthly Deductible Expenses ($)</label><input id="t_exp" type="number" value="1400" oninput="calcTax()"></div>
+        <div class="field"><label>Estimated Self-Employment &amp; Income Tax (%)</label><input id="t_rate" type="number" value="25" oninput="calcTax()"></div>
+      </div>
+      <div class="result-card">
+        <div>
+          <div class="kpi"><span>Monthly Net Profit</span><strong id="r_tprof">$7,100</strong></div>
+          <div class="kpi"><span>Set Aside Monthly for Taxes</span><strong id="r_tmo">$1,775</strong></div>
+          <div class="kpi"><span>Quarterly Estimated Tax (Q1–Q4)</span><strong id="r_tqtr">$5,325</strong></div>
+          <div class="kpi"><span>Safe Monthly Take-Home Pay</span><strong id="r_thome">$5,325</strong></div>
+        </div>
+        <div class="upsell">
+          <p>Automate your entire 2027 P&amp;L, Schedule C deductions &amp; Client Invoices:</p>
+          <a href="https://minhhiu.gumroad.com/l/2027-bookkeeping-dashboard" target="_blank">Get 2027 Bookkeeping Dashboard ($19) &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calculator 3: 50/30/20 -->
+    <div id="b50" class="panel">
+      <div>
+        <div class="field"><label>Monthly Take-Home Income ($)</label><input id="b_inc" type="number" value="5500" oninput="calc50()"></div>
+        <div class="field"><label>Extra Monthly Debt Snowball ($)</label><input id="b_ext" type="number" value="400" oninput="calc50()"></div>
+      </div>
+      <div class="result-card">
+        <div>
+          <div class="kpi"><span>Needs Budget (50%)</span><strong id="r_b50">$2,750 / mo</strong></div>
+          <div class="kpi"><span>Wants &amp; Lifestyle (30%)</span><strong id="r_b30">$1,650 / mo</strong></div>
+          <div class="kpi"><span>Savings &amp; Debt (20%)</span><strong id="r_b20">$1,100 / mo</strong></div>
+          <div class="kpi"><span>Annual Wealth &amp; Debt Payoff Power</span><strong id="r_byr">$18,000 / yr</strong></div>
+        </div>
+        <div class="upsell">
+          <p>Track all 12 months, Debt Snowball payoff dates, Net Worth &amp; 10 Sinking Funds:</p>
+          <a href="https://minhhiu.gumroad.com/l/2027-personal-finance-dashboard" target="_blank">Get Personal Finance Dashboard ($14) &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-title">
+    <h2>2027 Automated Excel &amp; Google Sheets Templates</h2>
+    <p>One-time payment. Zero monthly subscriptions. Use promo code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+  </div>
+
+  <div class="grid">
+    <div class="pcard featured"><span class="ptag">Best Value &bull; Save 60%</span><h3>2027 Ultimate 6-in-1 All-Access Vault</h3><p>All 6 flagship 2027 dashboards (Bookkeeping, Personal Finance, E-Commerce, Wedding, Creator &amp; Habit OS) in one instant download.</p><div class="pfoot"><span class="price">$39</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">Get Vault &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">Small Business</span><h3>2027 Small Business Bookkeeping &amp; Tax</h3><p>7 connected tabs: Live Dashboard, Automated Jan–Dec P&amp;L, Income/Expense Logs, Q1–Q4 Tax Estimator &amp; Client Invoice Tracker.</p><div class="pfoot"><span class="price">$19</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-bookkeeping-dashboard" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">Personal Finance</span><h3>2027 50/30/20 Budget &amp; Debt Snowball</h3><p>7 tabs: 50/30/20 Annual Budget, Debt Snowball Accelerator, 12-Month Net Worth Trajectory &amp; 10 Sinking Funds Goals.</p><div class="pfoot"><span class="price">$14</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-personal-finance-dashboard" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">2-in-1 Bundle</span><h3>Business + Personal Finance Bundle</h3><p>Separate business books &amp; personal money properly in 2027. Includes both 7-tab flagship dashboards (Save $6).</p><div class="pfoot"><span class="price">$27</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-complete-finance-mega-bundle" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">E-Commerce</span><h3>2027 Etsy &amp; Shopify Seller Profit Dashboard</h3><p>Auto-deduct platform fees, COGS, shipping &amp; ad spend plus an Anti-Loss SKU Pricing Calculator &amp; 12-month store P&amp;L.</p><div class="pfoot"><span class="price">$16</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-ecommerce-seller-dashboard" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">Wedding 2027</span><h3>2027 Wedding Budget &amp; Guest Planner</h3><p>Estimated vs. Actual vs. Paid budget tracker, 300-guest RSVP &amp; meal planner, vendor payment schedule &amp; 12-month checklist.</p><div class="pfoot"><span class="price">$19</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-wedding-budget-planner" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">Creators</span><h3>2027 Content Creator &amp; Sponsorship OS</h3><p>200-row YouTube/TikTok/Reels calendar, Brand Deal CRM pipeline, AdSense &amp; Affiliate income tracker and growth charts.</p><div class="pfoot"><span class="price">$15</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-content-creator-os" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">New Year 2027</span><h3>2027 Habit Tracker &amp; 90-Day Goal OS</h3><p>12 daily habits x 31-day auto scoring grid, live consistency trend charts, 90-day goal sprints, weekly time-block &amp; book log.</p><div class="pfoot"><span class="price">$14</span><a class="buy" href="https://minhhiu.gumroad.com/l/2027-habit-tracker-life-os" target="_blank">Preview &rarr;</a></div></div>
+    <div class="pcard"><span class="ptag">Free Starter</span><h3>FREE 2027 Budget &amp; Profit Quick-Check</h3><p>Try our clean design risk-free ($0). Grade your 50/30/20 monthly budget and freelancer tax reserve in 30 seconds.</p><div class="pfoot"><span class="price">$0+</span><a class="buy" href="https://minhhiu.gumroad.com/l/free-2027-budget-profit-check" target="_blank">Free Download</a></div></div>
+  </div>
+</main>
+
+<footer>&copy; 2027 Minh Hieu Studio &bull; Works in Microsoft Excel &amp; Google Sheets &bull; <a href="https://minhhiu.gumroad.com" style="color:var(--sage);font-weight:700;">Visit Gumroad Store</a></footer>
+
+<script>
+function showTab(id, btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active'); btn.classList.add('active');
+}
+function fmt(n){ return '$' + n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+function fmt0(n){ return '$' + Math.round(n).toLocaleString('en-US'); }
+function calcEcom(){
+  const p=+e_price.value||0, c=+e_cogs.value||0, s=+e_ship.value||0, f=(+e_fee.value||0)/100, a=(+e_ads.value||0)/100;
+  const fees=p*(f+a), be=(1-f-a)>0?(c+s)/(1-f-a):0, prof=p-c-s-fees, marg=p>0?(prof/p)*100:0;
+  r_efees.textContent=fmt(fees); r_ebe.textContent=fmt(be); r_eprof.textContent=fmt(prof); r_emarg.textContent=marg.toFixed(1)+'%';
+}
+function calcTax(){
+  const rev=+t_rev.value||0, exp=+t_exp.value||0, rt=(+t_rate.value||0)/100;
+  const prof=Math.max(0,rev-exp), mo=prof*rt;
+  r_tprof.textContent=fmt0(prof); r_tmo.textContent=fmt0(mo); r_tqtr.textContent=fmt0(mo*3); r_thome.textContent=fmt0(prof-mo);
+}
+function calc50(){
+  const inc=+b_inc.value||0, ext=+b_ext.value||0;
+  r_b50.textContent=fmt0(inc*0.5)+' / mo'; r_b30.textContent=fmt0(inc*0.3)+' / mo'; r_b20.textContent=fmt0(inc*0.2)+' / mo'; r_byr.textContent=fmt0((inc*0.2+ext)*12)+' / yr';
+}
+calcEcom(); calcTax(); calc50();
+</script>
+</body>
+</html>
