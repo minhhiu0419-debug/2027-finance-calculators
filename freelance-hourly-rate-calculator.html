@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Freelance Hourly Rate Calculator (After Taxes &amp; PTO) | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 Freelance Hourly & Day Rate Calculator. Factor in desired take-home income, self-employment taxes, business overhead, vacation weeks, and non-billable admin hours.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/freelance-hourly-rate-calculator.html">
+<style>
+  :root { --dark:#0B2018; --sage:#1B4332; --gold:#F6C945; --bg:#F4F7F5; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D5E0DA; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#0B1E16; padding:12px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#D8EDE2; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(246,201,69,.18); color:var(--gold); }
+  header { background:linear-gradient(135deg,#0B2018 0%,#1B4332 55%,#14284B 100%); color:#fff; padding:44px 20px 58px; text-align:center; }
+  .badge { display:inline-block; background:rgba(246,201,69,.18); color:var(--gold); border:1px solid rgba(246,201,69,.42); font-size:12px; font-weight:800; letter-spacing:1.1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,40px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#D5ECE0; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(15,35,25,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:11px 13px; border:1px solid #C6D5CD; border-radius:9px; font-size:15px; font-weight:700; }
+  .res { background:#F5FAF7; border:1px solid #C6DCD0; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #DCE8E1; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--sage); }
+  .hero-rate { background:var(--dark); color:#fff; border-radius:12px; padding:18px; text-align:center; margin:14px 0; }
+  .hero-rate span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#A7F3D0; font-weight:700; }
+  .hero-rate strong { font-size:32px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--sage); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#0B2018; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--sage); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./freelance-hourly-rate-calculator.html" class="active">Freelance Rate</a>
+  <a href="./tiktok-shop-profit-calculator.html">TikTok Shop Calc</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+  <a href="./wedding-budget-calculator.html">Wedding Budget</a>
+  <a href="./creator-sponsorship-rate-calculator.html">Creator Rate</a>
+  <a href="./vn-shopee-tiktok.html">Shopee/TikTok VN</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Freelancer Pricing Tool &bull; Zero Signup</div>
+  <h1>Freelance Hourly &amp; Day Rate Calculator (2027)</h1>
+  <p>Stop pricing like an employee. Factor in self-employment taxes, software overhead, vacation weeks, and non-billable admin time to find your true minimum rate.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Target Annual Take-Home Salary ($)</label><input id="sal" type="number" value="80000" step="2500" oninput="calc()"></div>
+      <div class="field"><label>Annual Business Expenses &amp; Software ($)</label><input id="exp" type="number" value="8400" step="200" oninput="calc()"></div>
+      <div class="field"><label>Estimated Self-Employment &amp; Income Tax (%)</label><input id="tax" type="number" value="27" step="1" oninput="calc()"></div>
+      <div class="field"><label>Vacation, Holidays &amp; Sick Weeks / Year</label><input id="off" type="number" value="5" step="1" oninput="calc()"></div>
+      <div class="field"><label>Billable Client Hours / Week (Realistic: 22–30h)</label><input id="hrs" type="number" value="25" step="1" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Gross Revenue Needed / Year</span><strong id="r_gross">$118,000</strong></div>
+        <div class="kpi"><span>Annual Billable Hours</span><strong id="r_hrs">1,175 hrs</strong></div>
+        <div class="kpi"><span>Minimum Day Rate (8h)</span><strong id="r_day">$804 / day</strong></div>
+        <div class="kpi"><span>Monthly Revenue Target</span><strong id="r_mo">$9,833 / mo</strong></div>
+        <div class="hero-rate">
+          <span>Your Minimum Hourly Rate</span>
+          <strong id="r_hr">$101 / hour</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Track client invoices, expenses, Schedule C deductions &amp; Q1–Q4 taxes automatically in Excel &amp; Google Sheets — code <strong>NEWYEAR2027</strong> takes 25% OFF!</p>
+        <a href="https://minhhiu.gumroad.com/l/2027-bookkeeping-dashboard" target="_blank">Get 2027 Bookkeeping Dashboard ($19) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="https://minhhiu.gumroad.com/l/2027-complete-finance-mega-bundle" target="_blank">Business + Personal Finance Bundle ($27)</a></footer>
+<script>
+function calc(){
+  const s=+sal.value||0, e=+exp.value||0, t=Math.min(0.7,(+tax.value||0)/100);
+  const wks=Math.max(1, 52-(+off.value||0)), h=Math.max(1, +hrs.value||1);
+  const gross = (s / (1 - t)) + e;
+  const billHrs = wks * h;
+  const hrRate = gross / billHrs;
+  r_gross.textContent = '$' + Math.round(gross).toLocaleString('en-US');
+  r_hrs.textContent = Math.round(billHrs).toLocaleString('en-US') + ' hrs';
+  r_hr.textContent = '$' + Math.ceil(hrRate).toLocaleString('en-US') + ' / hour';
+  r_day.textContent = '$' + Math.round(hrRate * 8).toLocaleString('en-US') + ' / day';
+  r_mo.textContent = '$' + Math.round(gross / 12).toLocaleString('en-US') + ' / mo';
+}
+calc();
+</script>
+</body>
+</html>

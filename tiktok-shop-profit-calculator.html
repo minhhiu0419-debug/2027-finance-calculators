@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 TikTok Shop Profit Margin &amp; Affiliate Fee Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 TikTok Shop seller profit calculator. Factor in 6% referral fee, creator affiliate commissions, shipping subsidies, ad spend, and return rate to find true net profit per order.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/tiktok-shop-profit-calculator.html">
+<style>
+  :root { --dark:#11131A; --pink:#E11D48; --cyan:#06B6D4; --gold:#FACC15; --bg:#F8F9FB; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#E2E8F0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#090B10; padding:12px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#CBD5E1; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(225,29,72,.24); color:#FDA4AF; }
+  header { background:linear-gradient(135deg,#090B10 0%,#261025 55%,#132B3A 100%); color:#fff; padding:44px 20px 58px; text-align:center; }
+  .badge { display:inline-block; background:rgba(6,182,212,.18); color:#67E8F9; border:1px solid rgba(6,182,212,.45); font-size:12px; font-weight:800; letter-spacing:1.1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,40px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#E2E8F0; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(15,23,42,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:13px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:10px 13px; border:1px solid #CBD5E1; border-radius:9px; font-size:15px; font-weight:700; }
+  .res { background:#F8FAFC; border:1px solid #CBD5E1; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #E2E8F0; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--dark); }
+  .kpi strong.good { color:#15803D; }
+  .kpi strong.bad { color:#DC2626; }
+  .hero-rate { background:var(--dark); color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .hero-rate span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#67E8F9; font-weight:700; }
+  .hero-rate strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:#1B4332; color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#0B2018; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--pink); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./freelance-hourly-rate-calculator.html">Freelance Rate</a>
+  <a href="./tiktok-shop-profit-calculator.html" class="active">TikTok Shop Calc</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+  <a href="./wedding-budget-calculator.html">Wedding Budget</a>
+  <a href="./creator-sponsorship-rate-calculator.html">Creator Rate</a>
+  <a href="./vn-shopee-tiktok.html">Shopee/TikTok VN</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 TikTok Shop Seller Tool &bull; Zero Signup</div>
+  <h1>TikTok Shop Profit Margin &amp; Break-Even Calculator</h1>
+  <p>Calculate true net profit per order after TikTok Shop's referral fee, creator affiliate commissions, shipping subsidies, GMV Max ads, and returns.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Selling Price ($)</label><input id="price" type="number" value="29.99" step="0.5" oninput="calc()"></div>
+      <div class="field"><label>Landed Product Cost / COGS ($)</label><input id="cogs" type="number" value="6.50" step="0.25" oninput="calc()"></div>
+      <div class="field"><label>Fulfillment, Shipping &amp; Packaging ($)</label><input id="ship" type="number" value="4.80" step="0.25" oninput="calc()"></div>
+      <div class="field"><label>TikTok Shop Referral Fee (%)</label><input id="fee" type="number" value="6.0" step="0.5" oninput="calc()"></div>
+      <div class="field"><label>Creator Affiliate Commission (%)</label><input id="aff" type="number" value="15.0" step="1" oninput="calc()"></div>
+      <div class="field"><label>TikTok Ads / GMV Max Spend (%)</label><input id="ads" type="number" value="12.0" step="1" oninput="calc()"></div>
+      <div class="field"><label>Refund / Return Allowance (%)</label><input id="ret" type="number" value="4.0" step="0.5" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Total Variable Fee + Aff + Ads (%)</span><strong id="r_pct">37.0%</strong></div>
+        <div class="kpi"><span>Total Fees &amp; Ads / Order</span><strong id="r_fees">$11.10</strong></div>
+        <div class="kpi"><span>Break-Even Minimum Price</span><strong id="r_be">$17.94</strong></div>
+        <div class="kpi"><span>Break-Even Ad ROAS</span><strong id="r_roas">2.4x</strong></div>
+        <div class="hero-rate">
+          <span>True Net Profit &amp; Margin / Order</span>
+          <strong id="r_prof">$7.59 (25.3%)</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Track TikTok Shop, Etsy, Shopify &amp; Amazon orders, SKU pricing, ads &amp; 12-month P&amp;L in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a href="https://minhhiu.gumroad.com/l/2027-ecommerce-seller-dashboard" target="_blank">Get E-Commerce Profit Dashboard ($16) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="https://minhhiu.gumroad.com/l/2027-ultimate-all-access-vault" target="_blank">All 6 Dashboards Vault ($39)</a></footer>
+<script>
+function calc(){
+  const p=+price.value||0, c=+cogs.value||0, s=+ship.value||0;
+  const pct=(+fee.value||0)+(+aff.value||0)+(+ads.value||0)+(+ret.value||0);
+  const ratio=pct/100, fees=p*ratio;
+  const be=(1-ratio)>0 ? (c+s)/(1-ratio) : 0;
+  const prof=p-c-s-fees;
+  const marg=p>0 ? (prof/p)*100 : 0;
+  const preAdMargin = p>0 ? (p - c - s - p*((+fee.value||0)+(+aff.value||0)+(+ret.value||0))/100)/p : 0;
+  const beRoas = preAdMargin > 0 ? (1 / preAdMargin) : 0;
+  r_pct.textContent = pct.toFixed(1) + '%';
+  r_fees.textContent = '$' + fees.toFixed(2);
+  r_be.textContent = '$' + be.toFixed(2);
+  r_roas.textContent = beRoas > 0 ? beRoas.toFixed(2) + 'x' : 'N/A';
+  r_prof.textContent = '$' + prof.toFixed(2) + ' (' + marg.toFixed(1) + '%)';
+}
+calc();
+</script>
+</body>
+</html>
