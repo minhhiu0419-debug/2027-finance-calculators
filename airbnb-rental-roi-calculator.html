@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Rental Property &amp; Airbnb Cash Flow / Cap Rate Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 Airbnb & rental property ROI calculator. Enter purchase price, cash invested, monthly rent, occupancy & operating costs to calculate Cap Rate, NOI, and Cash-on-Cash ROI.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/airbnb-rental-roi-calculator.html">
+<style>
+  :root { --dark:#0B1A2E; --teal:#14533F; --gold:#FACC15; --bg:#F4F7FA; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D5E0EC; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#091525; padding:11px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#CBD5E1; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(250,204,21,.18); color:var(--gold); }
+  header { background:linear-gradient(135deg,#0B1A2E 0%,#163354 55%,#143E32 100%); color:#fff; padding:42px 20px 56px; text-align:center; }
+  .badge { display:inline-block; background:rgba(250,204,21,.18); color:var(--gold); border:1px solid rgba(250,204,21,.45); font-size:12px; font-weight:800; letter-spacing:1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,39px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#D6E6F2; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(11,26,46,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:13px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:10px 13px; border:1px solid #C6D4E3; border-radius:9px; font-size:15px; font-weight:700; }
+  .res { background:#F5F9FC; border:1px solid #C6D8E8; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #DCE7F2; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--dark); }
+  .hero { background:var(--dark); color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .hero span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#93C5FD; font-weight:700; }
+  .hero strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--teal); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#0B1A2E; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--teal); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div style="background:#F6C945;color:#0F172A;text-align:center;padding:8px 14px;font-size:13px;font-weight:800;">🎉 2027 Launch Sale: 25% OFF all Excel &amp; Google Sheets templates with code <code>NEWYEAR2027</code> &bull; <a href="https://payhip.com/MyMood" target="_blank" style="color:#0F172A;text-decoration:underline;">Shop Payhip (PayPal/Card)</a> &bull; <a href="https://minhhiu.gumroad.com/" target="_blank" style="color:#0F172A;text-decoration:underline;">Gumroad Store</a></div>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./airbnb-rental-roi-calculator.html" class="active">Airbnb / Rental ROI</a>
+  <a href="./recipe-food-cost-calculator.html">Cafe Food Cost</a>
+  <a href="./job-offer-comparison-calculator.html">Job Offer Comp</a>
+  <a href="./freelance-hourly-rate-calculator.html">Freelance Rate</a>
+  <a href="./tiktok-shop-profit-calculator.html">TikTok Shop</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Real Estate &amp; STR Tool &bull; Zero Signup</div>
+  <h1>Rental Property &amp; Airbnb Cash Flow + Cap Rate Calculator</h1>
+  <p>Analyze any long-term rental or short-term Airbnb/VRBO deal in 15 seconds — computes NOI, Cap Rate, annual cash flow, and Cash-on-Cash ROI.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Property Purchase Price ($)</label><input id="price" type="number" value="320000" step="5000" oninput="calc()"></div>
+      <div class="field"><label>Total Cash Invested — Down Payment + Closing + Rehab ($)</label><input id="cash" type="number" value="72000" step="2000" oninput="calc()"></div>
+      <div class="field"><label>Gross Monthly Rent / Airbnb Payout ($)</label><input id="rent" type="number" value="3600" step="100" oninput="calc()"></div>
+      <div class="field"><label>Monthly Mortgage Payment — P&amp;I ($)</label><input id="mort" type="number" value="1650" step="50" oninput="calc()"></div>
+      <div class="field"><label>Monthly Operating Costs — Tax, Insurance, Cleaning, HOA, Repairs ($)</label><input id="opex" type="number" value="850" step="50" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Annual Net Operating Income (NOI)</span><strong id="r_noi">$33,000</strong></div>
+        <div class="kpi"><span>Property Cap Rate</span><strong id="r_cap">10.3%</strong></div>
+        <div class="kpi"><span>Monthly Net Cash Flow</span><strong id="r_mo">$1,100 / mo</strong></div>
+        <div class="kpi"><span>Annual Net Cash Flow</span><strong id="r_yr">$13,200 / yr</strong></div>
+        <div class="hero">
+          <span>Cash-on-Cash ROI</span>
+          <strong id="r_coc">18.3%</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Track unlimited properties, monthly Airbnb bookings, Schedule E tax deductions &amp; 12-month NOI charts in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a id="buy_link" href="https://payhip.com/b/EMw7G" target="_blank">Get 2027 Rental &amp; Airbnb Dashboard ($19) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="./">All 10 Free 2027 Calculators</a></footer>
+<script>
+function calc(){
+  const p=+price.value||1, c=+cash.value||1, r=+rent.value||0, m=+mort.value||0, o=+opex.value||0;
+  const noi = (r - o) * 12;
+  const cfMo = r - o - m;
+  const cfYr = cfMo * 12;
+  r_noi.textContent = '$' + Math.round(noi).toLocaleString('en-US');
+  r_cap.textContent = ((noi/p)*100).toFixed(1) + '%';
+  r_mo.textContent = '$' + Math.round(cfMo).toLocaleString('en-US') + ' / mo';
+  r_yr.textContent = '$' + Math.round(cfYr).toLocaleString('en-US') + ' / yr';
+  r_coc.textContent = ((cfYr/c)*100).toFixed(1) + '%';
+}
+calc();
+</script>
+</body>
+</html>

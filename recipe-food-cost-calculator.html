@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Restaurant, Cafe &amp; Bakery Recipe Food Cost Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 Food Cost % & Menu Pricing Calculator for cafes, bakeries, restaurants & home bakers. Enter ingredient + packaging cost to find exact Food Cost % and target menu price.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/recipe-food-cost-calculator.html">
+<style>
+  :root { --dark:#261710; --sage:#1F4A33; --gold:#F6C945; --bg:#FAF7F5; --card:#FFFFFF; --text:#231F20; --muted:#5C524C; --border:#E6DCD5; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#1D110C; padding:11px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#E8DDD7; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(246,201,69,.18); color:var(--gold); }
+  header { background:linear-gradient(135deg,#261710 0%,#4F2E1E 55%,#1F3D29 100%); color:#fff; padding:42px 20px 56px; text-align:center; }
+  .badge { display:inline-block; background:rgba(246,201,69,.18); color:var(--gold); border:1px solid rgba(246,201,69,.45); font-size:12px; font-weight:800; letter-spacing:1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,39px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#EFE2DB; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(38,23,16,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:10px 13px; border:1px solid #D9C9BF; border-radius:9px; font-size:15px; font-weight:700; }
+  .res { background:#FCF9F7; border:1px solid #E6D6CC; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #EFE4DD; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--dark); }
+  .hero { background:var(--dark); color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .hero span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#FDE68A; font-weight:700; }
+  .hero strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--sage); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#261710; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--sage); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div style="background:#F6C945;color:#0F172A;text-align:center;padding:8px 14px;font-size:13px;font-weight:800;">🎉 2027 Launch Sale: 25% OFF all Excel &amp; Google Sheets templates with code <code>NEWYEAR2027</code> &bull; <a href="https://payhip.com/MyMood" target="_blank" style="color:#0F172A;text-decoration:underline;">Shop Payhip (PayPal/Card)</a> &bull; <a href="https://minhhiu.gumroad.com/" target="_blank" style="color:#0F172A;text-decoration:underline;">Gumroad Store</a></div>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./airbnb-rental-roi-calculator.html">Airbnb / Rental ROI</a>
+  <a href="./recipe-food-cost-calculator.html" class="active">Cafe Food Cost</a>
+  <a href="./job-offer-comparison-calculator.html">Job Offer Comp</a>
+  <a href="./freelance-hourly-rate-calculator.html">Freelance Rate</a>
+  <a href="./tiktok-shop-profit-calculator.html">TikTok Shop</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Cafe, Bakery &amp; F&amp;B Tool &bull; Zero Signup</div>
+  <h1>Recipe Food Cost % &amp; Menu Pricing Calculator</h1>
+  <p>Stop guessing menu prices. Enter ingredient cost, packaging, and target Food Cost % (25%–32%) to price every drink, pastry, or dish profitably.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Total Recipe Batch Ingredient Cost ($)</label><input id="batch" type="number" value="18.40" step="0.5" oninput="calc()"></div>
+      <div class="field"><label>Portions / Servings Per Batch</label><input id="serv" type="number" value="12" step="1" oninput="calc()"></div>
+      <div class="field"><label>To-Go Cup / Box / Napkin Packaging Cost Per Portion ($)</label><input id="pack" type="number" value="0.28" step="0.05" oninput="calc()"></div>
+      <div class="field"><label>Your Current Menu Selling Price ($)</label><input id="cur" type="number" value="5.75" step="0.25" oninput="calc()"></div>
+      <div class="field"><label>Target Food Cost % (Industry Standard: 25%–30%)</label><input id="tgt" type="number" value="28" step="1" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Total COGS Per Portion</span><strong id="r_cogs">$1.81</strong></div>
+        <div class="kpi"><span>Current Food Cost %</span><strong id="r_fc">31.5%</strong></div>
+        <div class="kpi"><span>Gross Profit Per Portion</span><strong id="r_gp">$3.94</strong></div>
+        <div class="hero">
+          <span>Suggested Menu Price (at Target %)</span>
+          <strong id="r_sug">$6.48</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Manage your entire Master Ingredient Library, 25+ Recipe Cost Cards &amp; 12-Month Prime Cost P&amp;L automatically in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a id="buy_link" href="https://payhip.com/b/tALfH" target="_blank">Get 2027 Cafe &amp; Bakery Food Cost Sheet ($15) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="./">All 10 Free 2027 Calculators</a></footer>
+<script>
+function calc(){
+  const b=+batch.value||0, s=Math.max(1,+serv.value||1), pk=+pack.value||0, cur=+cur.value||0, t=Math.max(1,+tgt.value||28)/100;
+  const cogs = (b/s) + pk;
+  const fc = cur>0 ? (cogs/cur)*100 : 0;
+  const gp = cur - cogs;
+  const sug = cogs / t;
+  r_cogs.textContent = '$' + cogs.toFixed(2);
+  r_fc.textContent = fc.toFixed(1) + '%';
+  r_gp.textContent = '$' + gp.toFixed(2);
+  r_sug.textContent = '$' + sug.toFixed(2);
+}
+calc();
+</script>
+</body>
+</html>

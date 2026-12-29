@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Job Offer &amp; Total Compensation Comparison Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 Job Offer Comparison Calculator. Compare Base Salary, Bonus, Annual Equity, 401k match, and Commute Costs side-by-side to see which job offer actually pays more.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/job-offer-comparison-calculator.html">
+<style>
+  :root { --dark:#12163A; --teal:#135E53; --cyan:#38BDF8; --gold:#FACC15; --bg:#F5F6FA; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D9DDEE; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#0D102B; padding:11px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#D3D9F0; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(56,189,248,.18); color:var(--cyan); }
+  header { background:linear-gradient(135deg,#12163A 0%,#262C6E 55%,#13423D 100%); color:#fff; padding:42px 20px 56px; text-align:center; }
+  .badge { display:inline-block; background:rgba(56,189,248,.18); color:var(--cyan); border:1px solid rgba(56,189,248,.45); font-size:12px; font-weight:800; letter-spacing:1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,39px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#DCE2FA; max-width:650px; margin:0 auto; }
+  main { max-width:1040px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(18,22,58,.08); padding:28px; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .col { background:#F8F9FD; border:1px solid #DDE1F2; border-radius:14px; padding:20px; }
+  .col h3 { font-size:18px; color:var(--dark); margin-bottom:14px; }
+  .field { margin-bottom:11px; }
+  .field label { display:block; font-size:12.5px; font-weight:800; color:var(--muted); margin-bottom:4px; }
+  .field input { width:100%; padding:9px 11px; border:1px solid #CBD2E8; border-radius:8px; font-size:14.5px; font-weight:700; }
+  .tot { margin-top:14px; background:var(--dark); color:#fff; border-radius:10px; padding:14px; text-align:center; }
+  .tot span { display:block; font-size:11.5px; text-transform:uppercase; color:var(--cyan); font-weight:700; }
+  .tot strong { font-size:26px; color:var(--gold); font-weight:900; }
+  .verdict { grid-column:1 / -1; background:linear-gradient(135deg,#13423D 0%,#12163A 100%); color:#fff; border-radius:14px; padding:22px; text-align:center; }
+  .verdict h2 { font-size:24px; color:var(--gold); margin-bottom:8px; }
+  .verdict p { font-size:14px; color:#DCEEF0; margin-bottom:14px; }
+  .verdict a { display:inline-block; background:var(--cyan); color:#0D102B; font-weight:900; text-decoration:none; padding:11px 22px; border-radius:9px; font-size:14.5px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--dark); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div style="background:#F6C945;color:#0F172A;text-align:center;padding:8px 14px;font-size:13px;font-weight:800;">🎉 2027 Launch Sale: 25% OFF all Excel &amp; Google Sheets templates with code <code>NEWYEAR2027</code> &bull; <a href="https://payhip.com/MyMood" target="_blank" style="color:#0F172A;text-decoration:underline;">Shop Payhip (PayPal/Card)</a> &bull; <a href="https://minhhiu.gumroad.com/" target="_blank" style="color:#0F172A;text-decoration:underline;">Gumroad Store</a></div>
+<nav>
+  <a href="./">Profit / Tax / 50-30-20</a>
+  <a href="./airbnb-rental-roi-calculator.html">Airbnb / Rental ROI</a>
+  <a href="./recipe-food-cost-calculator.html">Cafe Food Cost</a>
+  <a href="./job-offer-comparison-calculator.html" class="active">Job Offer Comp</a>
+  <a href="./freelance-hourly-rate-calculator.html">Freelance Rate</a>
+  <a href="./tiktok-shop-profit-calculator.html">TikTok Shop</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Career &amp; Salary Tool &bull; Zero Signup</div>
+  <h1>Job Offer Total Compensation Comparator (Remote vs. Hybrid)</h1>
+  <p>Don't compare base salary alone. Factor in annual bonus, equity, 401k match, and hidden commuting costs to see which 2027 offer truly pays more.</p>
+</header>
+<main>
+  <div class="box">
+    <div class="col">
+      <h3>Offer A (e.g., Remote)</h3>
+      <div class="field"><label>Base Salary ($/yr)</label><input id="a_base" type="number" value="112000" step="1000" oninput="calc()"></div>
+      <div class="field"><label>Annual Bonus ($/yr)</label><input id="a_bon" type="number" value="8000" step="500" oninput="calc()"></div>
+      <div class="field"><label>Annual Equity / RSUs ($/yr)</label><input id="a_eq" type="number" value="15000" step="500" oninput="calc()"></div>
+      <div class="field"><label>401k Match &amp; Stipends ($/yr)</label><input id="a_ben" type="number" value="5000" step="250" oninput="calc()"></div>
+      <div class="field"><label>Annual Commute, Gas &amp; Parking Cost ($/yr)</label><input id="a_com" type="number" value="0" step="250" oninput="calc()"></div>
+      <div class="tot"><span>Offer A True Net Total Comp</span><strong id="r_a">$140,000</strong></div>
+    </div>
+    <div class="col">
+      <h3>Offer B (e.g., Hybrid / In-Office)</h3>
+      <div class="field"><label>Base Salary ($/yr)</label><input id="b_base" type="number" value="122000" step="1000" oninput="calc()"></div>
+      <div class="field"><label>Annual Bonus ($/yr)</label><input id="b_bon" type="number" value="6000" step="500" oninput="calc()"></div>
+      <div class="field"><label>Annual Equity / RSUs ($/yr)</label><input id="b_eq" type="number" value="5000" step="500" oninput="calc()"></div>
+      <div class="field"><label>401k Match &amp; Stipends ($/yr)</label><input id="b_ben" type="number" value="4800" step="250" oninput="calc()"></div>
+      <div class="field"><label>Annual Commute, Gas &amp; Parking Cost ($/yr)</label><input id="b_com" type="number" value="5400" step="250" oninput="calc()"></div>
+      <div class="tot"><span>Offer B True Net Total Comp</span><strong id="r_b">$132,400</strong></div>
+    </div>
+    <div class="verdict">
+      <h2 id="r_win">Offer A wins by +$7,600 / year!</h2>
+      <p>Track 150+ job applications, interview conversion funnels, recruiter follow-ups &amp; multi-offer negotiations in our 2027 Excel &amp; Google Sheets Job Search OS — code <strong>NEWYEAR2027</strong> takes 25% OFF!</p>
+      <a id="buy_link" href="https://payhip.com/b/Y0ZAO" target="_blank">Get 2027 Job Search &amp; Salary OS ($12) &rarr;</a>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="./">All 10 Free 2027 Calculators</a></footer>
+<script>
+function calc(){
+  const a = (+a_base.value||0)+(+a_bon.value||0)+(+a_eq.value||0)+(+a_ben.value||0)-(+a_com.value||0);
+  const b = (+b_base.value||0)+(+b_bon.value||0)+(+b_eq.value||0)+(+b_ben.value||0)-(+b_com.value||0);
+  r_a.textContent = '$' + Math.round(a).toLocaleString('en-US');
+  r_b.textContent = '$' + Math.round(b).toLocaleString('en-US');
+  const diff = Math.abs(a - b);
+  if(a > b) r_win.textContent = 'Offer A wins by +$' + Math.round(diff).toLocaleString('en-US') + ' / year!';
+  else if(b > a) r_win.textContent = 'Offer B wins by +$' + Math.round(diff).toLocaleString('en-US') + ' / year!';
+  else r_win.textContent = 'Both offers are tied in Net Total Compensation!';
+}
+calc();
+</script>
+</body>
+</html>
