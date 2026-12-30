@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 TDEE, Calorie Deficit &amp; Macro Meal Prep Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 TDEE & Macro Calculator for fat loss, recomposition, or muscle gain. Get instant daily calories, Protein, Carbs & Fat gram targets with zero signup.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/macro-calorie-tdee-calculator.html">
+<style>
+  :root { --dark:#092420; --teal:#124D42; --mint:#34D399; --gold:#FACC15; --bg:#F4F9F7; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#CFE3DC; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#061A17; padding:11px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#CFE7DF; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(52,211,153,.2); color:var(--mint); }
+  header { background:linear-gradient(135deg,#092420 0%,#124D42 55%,#132B3A 100%); color:#fff; padding:42px 20px 56px; text-align:center; }
+  .badge { display:inline-block; background:rgba(52,211,153,.2); color:var(--mint); border:1px solid rgba(52,211,153,.45); font-size:12px; font-weight:800; letter-spacing:1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,39px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#D4ECE4; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(9,36,32,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:13px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input, .field select { width:100%; padding:10px 13px; border:1px solid #C2DBD2; border-radius:9px; font-size:15px; font-weight:700; background:#fff; }
+  .res { background:#F2FAF7; border:1px solid #C2E0D6; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #D7EBE4; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--dark); }
+  .hero { background:var(--dark); color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .hero span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--mint); font-weight:700; }
+  .hero strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--teal); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D8F3DC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--mint); color:#061A17; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--teal); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div style="background:#F6C945;color:#0F172A;text-align:center;padding:8px 14px;font-size:13px;font-weight:800;">🎉 2027 Launch Sale: 25% OFF all Excel &amp; Google Sheets templates with code <code>NEWYEAR2027</code> &bull; <a href="https://payhip.com/MyMood" target="_blank" style="color:#0F172A;text-decoration:underline;">Shop Payhip (PayPal/Card)</a> &bull; <a href="https://minhhiu.gumroad.com/" target="_blank" style="color:#0F172A;text-decoration:underline;">Gumroad Store</a></div>
+<nav>
+  <a href="./">All 12 Tools</a>
+  <a href="./macro-calorie-tdee-calculator.html" class="active">TDEE &amp; Macros</a>
+  <a href="./agency-project-pricing-calculator.html">Agency Quote</a>
+  <a href="./airbnb-rental-roi-calculator.html">Airbnb ROI</a>
+  <a href="./recipe-food-cost-calculator.html">Cafe Food Cost</a>
+  <a href="./job-offer-comparison-calculator.html">Job Offer</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Fitness &amp; Nutrition Tool &bull; Zero Signup</div>
+  <h1>TDEE, Calorie Deficit &amp; Daily Macro Calculator</h1>
+  <p>Calculate your exact 2027 daily calories plus Protein, Carbs, and Fat gram targets for fat loss, body recomposition, or lean muscle gain.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Biological Sex</label><select id="sex" onchange="calc()"><option value="m">Male</option><option value="f">Female</option></select></div>
+      <div class="field"><label>Age (years)</label><input id="age" type="number" value="28" oninput="calc()"></div>
+      <div class="field"><label>Current Weight (lbs)</label><input id="wt" type="number" value="178" oninput="calc()"></div>
+      <div class="field"><label>Height (inches — e.g., 5'9" = 69)</label><input id="ht" type="number" value="69" oninput="calc()"></div>
+      <div class="field"><label>Weekly Activity Level</label><select id="act" onchange="calc()"><option value="1.2">Sedentary (Desk Job)</option><option value="1.375">Light (1–3 workouts/wk)</option><option value="1.55" selected>Moderate (3–5 workouts/wk)</option><option value="1.725">Very Active (6–7 workouts/wk)</option></select></div>
+      <div class="field"><label>2027 Goal</label><select id="goal" onchange="calc()"><option value="-500" selected>Fat Loss (-500 kcal / ~1 lb/wk)</option><option value="-250">Lean Recomp (-250 kcal)</option><option value="0">Maintenance (0 kcal)</option><option value="300">Lean Muscle Gain (+300 kcal)</option></select></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Maintenance Calories (TDEE)</span><strong id="r_tdee">2,680 kcal</strong></div>
+        <div class="kpi"><span>Daily Protein Target</span><strong id="r_pro">178 g</strong></div>
+        <div class="kpi"><span>Daily Healthy Fats</span><strong id="r_fat">60 g</strong></div>
+        <div class="kpi"><span>Daily Carbs</span><strong id="r_carb">232 g</strong></div>
+        <div class="hero">
+          <span>Your 2027 Daily Calorie Target</span>
+          <strong id="r_cal">2,180 kcal / day</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Log 12-week weight loss curves, daily meal prep macros &amp; progressive overload workouts in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a id="buy_link" href="https://payhip.com/b/V6MCJ" target="_blank">Get 2027 Fitness &amp; Macro OS ($14) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="./">All 12 Free 2027 Calculators</a></footer>
+<script>
+function calc(){
+  const wKg = (+wt.value||150) * 0.453592, hCm = (+ht.value||68) * 2.54, a = +age.value||28;
+  const bmr = (10*wKg) + (6.25*hCm) - (5*a) + (sex.value==='m' ? 5 : -161);
+  const tdee = bmr * (+act.value||1.55);
+  const target = Math.max(1200, tdee + (+goal.value||0));
+  const pro = Math.round((+wt.value||150) * 0.95);
+  const fat = Math.round((target * 0.25) / 9);
+  const carb = Math.max(40, Math.round((target - pro*4 - fat*9) / 4));
+  r_tdee.textContent = Math.round(tdee).toLocaleString('en-US') + ' kcal';
+  r_cal.textContent = Math.round(target).toLocaleString('en-US') + ' kcal / day';
+  r_pro.textContent = pro + ' g';
+  r_fat.textContent = fat + ' g';
+  r_carb.textContent = carb + ' g';
+}
+calc();
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Agency Project Quote &amp; Retainer Profit Calculator | Minh Hieu Studio</title>
+<meta name="description" content="Free 2027 creative agency & freelance project quote calculator. Factor in team hours, contractor costs, revision buffer, and target profit margin to quote profitably.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://minhhiu0419-debug.github.io/2027-finance-calculators/agency-project-pricing-calculator.html">
+<style>
+  :root { --dark:#121A2B; --navy:#1E2F4D; --gold:#FACC15; --teal:#14534B; --bg:#F5F7FA; --card:#FFFFFF; --text:#1F2933; --muted:#52606D; --border:#D6DFEA; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  nav { background:#0C1220; padding:11px 16px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:13px; }
+  nav a { color:#CBD5E1; text-decoration:none; font-weight:700; padding:5px 10px; border-radius:7px; }
+  nav a:hover, nav a.active { background:rgba(250,204,21,.18); color:var(--gold); }
+  header { background:linear-gradient(135deg,#121A2B 0%,#1E2F4D 55%,#143E3A 100%); color:#fff; padding:42px 20px 56px; text-align:center; }
+  .badge { display:inline-block; background:rgba(250,204,21,.18); color:var(--gold); border:1px solid rgba(250,204,21,.45); font-size:12px; font-weight:800; letter-spacing:1px; padding:6px 14px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  header h1 { font-size:clamp(26px,4vw,39px); font-weight:900; max-width:780px; margin:0 auto 10px; }
+  header p { font-size:16px; color:#D6E2F0; max-width:650px; margin:0 auto; }
+  main { max-width:1020px; margin:-28px auto 60px; padding:0 20px; }
+  .box { background:var(--card); border:1px solid var(--border); border-radius:16px; box-shadow:0 14px 36px rgba(18,26,43,.08); padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  @media(max-width:760px){ .box { grid-template-columns:1fr; } }
+  .field { margin-bottom:13px; }
+  .field label { display:block; font-size:13px; font-weight:800; color:var(--muted); margin-bottom:5px; }
+  .field input { width:100%; padding:10px 13px; border:1px solid #C6D3E3; border-radius:9px; font-size:15px; font-weight:700; }
+  .res { background:#F5F8FC; border:1px solid #C9D7E8; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+  .kpi { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #DDE6F2; font-size:15px; }
+  .kpi:last-of-type { border-bottom:none; }
+  .kpi strong { font-size:18px; color:var(--dark); }
+  .hero { background:var(--dark); color:#fff; border-radius:12px; padding:16px; text-align:center; margin:14px 0; }
+  .hero span { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#93C5FD; font-weight:700; }
+  .hero strong { font-size:30px; color:var(--gold); font-weight:900; }
+  .upsell { background:var(--teal); color:#fff; border-radius:12px; padding:18px; text-align:center; }
+  .upsell p { font-size:13.5px; color:#D4F1EC; margin-bottom:12px; }
+  .upsell a { display:inline-block; background:var(--gold); color:#0C1220; font-weight:900; text-decoration:none; padding:10px 18px; border-radius:9px; font-size:14px; }
+  footer { text-align:center; padding:26px 20px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--navy); font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div style="background:#F6C945;color:#0F172A;text-align:center;padding:8px 14px;font-size:13px;font-weight:800;">🎉 2027 Launch Sale: 25% OFF all Excel &amp; Google Sheets templates with code <code>NEWYEAR2027</code> &bull; <a href="https://payhip.com/MyMood" target="_blank" style="color:#0F172A;text-decoration:underline;">Shop Payhip (PayPal/Card)</a> &bull; <a href="https://minhhiu.gumroad.com/" target="_blank" style="color:#0F172A;text-decoration:underline;">Gumroad Store</a></div>
+<nav>
+  <a href="./">All 12 Tools</a>
+  <a href="./macro-calorie-tdee-calculator.html">TDEE &amp; Macros</a>
+  <a href="./agency-project-pricing-calculator.html" class="active">Agency Quote</a>
+  <a href="./airbnb-rental-roi-calculator.html">Airbnb ROI</a>
+  <a href="./recipe-food-cost-calculator.html">Cafe Food Cost</a>
+  <a href="./job-offer-comparison-calculator.html">Job Offer</a>
+  <a href="./debt-snowball-calculator.html">Debt Snowball</a>
+</nav>
+<header>
+  <div class="badge">Free 2027 Agency &amp; Studio Tool &bull; Zero Signup</div>
+  <h1>Agency Project Quote &amp; Effective Hourly Rate Calculator</h1>
+  <p>Price brand identity, web design, video, or marketing retainers with a built-in scope-creep buffer so every client project hits your target net margin.</p>
+</header>
+<main>
+  <div class="box">
+    <div>
+      <div class="field"><label>Estimated Core Delivery Hours</label><input id="hrs" type="number" value="45" step="5" oninput="calc()"></div>
+      <div class="field"><label>Internal / Founder Blended Cost ($/hr)</label><input id="rate" type="number" value="75" step="5" oninput="calc()"></div>
+      <div class="field"><label>External Contractor / Freelancer Cost ($)</label><input id="sub" type="number" value="1200" step="100" oninput="calc()"></div>
+      <div class="field"><label>Scope-Creep &amp; Revision Buffer (%)</label><input id="buf" type="number" value="20" step="5" oninput="calc()"></div>
+      <div class="field"><label>Target Net Agency Profit Margin (%)</label><input id="marg" type="number" value="40" step="5" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <div>
+        <div class="kpi"><span>Buffered Delivery Hours</span><strong id="r_hrs">54 hrs</strong></div>
+        <div class="kpi"><span>Total Hard Delivery Cost</span><strong id="r_cost">$5,250</strong></div>
+        <div class="kpi"><span>Net Agency Profit</span><strong id="r_prof">$3,500</strong></div>
+        <div class="kpi"><span>Effective Blended Billing Rate</span><strong id="r_eff">$162 / hr</strong></div>
+        <div class="hero">
+          <span>Recommended Client Quote</span>
+          <strong id="r_quote">$8,750</strong>
+        </div>
+      </div>
+      <div class="upsell">
+        <p>Track weighted deal pipelines, monthly retainers (MRR), contractor costs &amp; project profitability per client in Excel &amp; Google Sheets — use code <strong>NEWYEAR2027</strong> for 25% OFF!</p>
+        <a id="buy_link" href="https://payhip.com/b/6Fm4N" target="_blank">Get 2027 Agency Client CRM OS ($19) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2027 Minh Hieu Studio &bull; <a href="./">All 12 Free 2027 Calculators</a></footer>
+<script>
+function calc(){
+  const h=(+hrs.value||0)*(1+(+buf.value||0)/100), cost=(h*(+rate.value||0))+(+sub.value||0);
+  const m=Math.min(0.85, Math.max(0.05, (+marg.value||40)/100));
+  const quote = cost / (1 - m);
+  const prof = quote - cost;
+  r_hrs.textContent = Math.round(h) + ' hrs';
+  r_cost.textContent = '$' + Math.round(cost).toLocaleString('en-US');
+  r_prof.textContent = '$' + Math.round(prof).toLocaleString('en-US');
+  r_eff.textContent = h>0 ? '$' + Math.round(quote/h).toLocaleString('en-US') + ' / hr' : '$0 / hr';
+  r_quote.textContent = '$' + Math.round(quote).toLocaleString('en-US');
+}
+calc();
+</script>
+</body>
+</html>
